@@ -626,7 +626,7 @@ console.log("✅ Nombres de ad accounts obtenidos (batch).");
 
     const campaignInfo = {};
     const campaignIdList = Array.from(missingCampaignIds);
-    const campaignBatches = chunkArray(campaignIdList, 50);
+    const campaignBatches = chunkArray(campaignIdList, 50); 
 
     for (let i = 0; i < campaignBatches.length; i++) {
       const batch = campaignBatches[i].map((id) => ({
