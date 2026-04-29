@@ -573,7 +573,7 @@ console.log("✅ Nombres de ad accounts obtenidos (batch).");
           accountNames[accId] = body.name || "Sin nombre";
         } catch {
           accountNames[accId] = "Desconocido";
-        }
+        } 
       });
 
       console.log(`✅ Batch ${i + 1}/${nameBatches.length} nombres procesado`);
