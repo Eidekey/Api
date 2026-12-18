@@ -217,7 +217,7 @@ console.log("✅ Nombres de ad accounts obtenidos (batch).");
     const merged7 = mergeData(insights7);
 
     console.log(`✅ Combinados 3 días: ${merged3.length}`);
-    console.log(`✅ Combinados 7 días: ${merged7.length}`);
+    console.log(`✅ Combinados 7 días: ${merged7.length}`); 
 
     res.json({
       "3_dias": merged3,
