@@ -34,7 +34,7 @@ app.post("/saludo", async (req, res) => {
     console.log("📅 Fechas:", fechas);
     console.log("📦 Body recibido:", req.body);
 
-    const token = "EAAWKn4ZCjg3ABPvM6yNdpT3m0YC4NlOZBqnk6NwP3357JZBlLVtfvSggaJde3bkislJxnIjagEGl5TZCgh2ZB9wFBHtBf7UxkaU90P3g7LMOpkv90ByZC4ODy83ebh4x7egB6vqsHZCecKWGwgAuKLHDOflDLKwlWMNZBv5bQgpCGvv7JlPkUCa4PJlRIRYvfeL5SAZDZD";
+    const token = "EAAxFqZC511AYBTVKZBfCZAGvZAxosjVVT98Te0zRfwhtddtuI3HZCZAqY28T379BancXYeeKDebWx8HaD2HssnO3RPZAoHsLsLAAZAZC8wztSGUbu04Ig8i2uZBiihjStAC7keqLkeWRzNR8L26MKHWUt3JtF4Ruxpc5aJDnZBnxW65ZBuZAUxYDDVOWZBKcEkCkZBEZAy3r";
     const ad_accounts = req.body?.ad_accounts ?? [];
 
     if (!ad_accounts.length) {
@@ -230,7 +230,7 @@ console.log("✅ Nombres de ad accounts obtenidos (batch).");
 
   } else if (req.body.tipo_solicitud === "Ad_accounts") {
 
-    const token = "EAAWKn4ZCjg3ABPvM6yNdpT3m0YC4NlOZBqnk6NwP3357JZBlLVtfvSggaJde3bkislJxnIjagEGl5TZCgh2ZB9wFBHtBf7UxkaU90P3g7LMOpkv90ByZC4ODy83ebh4x7egB6vqsHZCecKWGwgAuKLHDOflDLKwlWMNZBv5bQgpCGvv7JlPkUCa4PJlRIRYvfeL5SAZDZD";
+    const token = "EAAxFqZC511AYBTVKZBfCZAGvZAxosjVVT98Te0zRfwhtddtuI3HZCZAqY28T379BancXYeeKDebWx8HaD2HssnO3RPZAoHsLsLAAZAZC8wztSGUbu04Ig8i2uZBiihjStAC7keqLkeWRzNR8L26MKHWUt3JtF4Ruxpc5aJDnZBnxW65ZBuZAUxYDDVOWZBKcEkCkZBEZAy3r";
 
     try {
       // =========================
@@ -339,7 +339,7 @@ console.log("✅ Nombres de ad accounts obtenidos (batch).");
 
   } else if (req.body.tipo_solicitud == "custom_filter") {
   try {
-    const token = "EAAWKn4ZCjg3ABPvM6yNdpT3m0YC4NlOZBqnk6NwP3357JZBlLVtfvSggaJde3bkislJxnIjagEGl5TZCgh2ZB9wFBHtBf7UxkaU90P3g7LMOpkv90ByZC4ODy83ebh4x7egB6vqsHZCecKWGwgAuKLHDOflDLKwlWMNZBv5bQgpCGvv7JlPkUCa4PJlRIRYvfeL5SAZDZD";
+    const token = "EAAxFqZC511AYBTVKZBfCZAGvZAxosjVVT98Te0zRfwhtddtuI3HZCZAqY28T379BancXYeeKDebWx8HaD2HssnO3RPZAoHsLsLAAZAZC8wztSGUbu04Ig8i2uZBiihjStAC7keqLkeWRzNR8L26MKHWUt3JtF4Ruxpc5aJDnZBnxW65ZBuZAUxYDDVOWZBKcEkCkZBEZAy3r";
     const ad_accounts = req.body?.ad_accounts ?? [];
     const { since, until } = req.body ?? {};
 
@@ -531,7 +531,7 @@ console.log("✅ Nombres de ad accounts obtenidos (batch).");
   try {
     console.log("🚨 Iniciando revisión de errores a nivel de ad account (por ads directos, con batch)...");
 
-    const token = "EAAWKn4ZCjg3ABPvM6yNdpT3m0YC4NlOZBqnk6NwP3357JZBlLVtfvSggaJde3bkislJxnIjagEGl5TZCgh2ZB9wFBHtBf7UxkaU90P3g7LMOpkv90ByZC4ODy83ebh4x7egB6vqsHZCecKWGwgAuKLHDOflDLKwlWMNZBv5bQgpCGvv7JlPkUCa4PJlRIRYvfeL5SAZDZD";
+    const token = "EAAxFqZC511AYBTVKZBfCZAGvZAxosjVVT98Te0zRfwhtddtuI3HZCZAqY28T379BancXYeeKDebWx8HaD2HssnO3RPZAoHsLsLAAZAZC8wztSGUbu04Ig8i2uZBiihjStAC7keqLkeWRzNR8L26MKHWUt3JtF4Ruxpc5aJDnZBnxW65ZBuZAUxYDDVOWZBKcEkCkZBEZAy3r";
     const url_base = "https://graph.facebook.com/v23.0";
     const ad_accounts = req.body?.ad_accounts ?? [];
 
@@ -881,7 +881,7 @@ app.post("/slack", async (req, res) => {
 
     try {
       const API_VERSION = "v23.0";
-      const META_TOKEN = "EAAWKn4ZCjg3ABPvM6yNdpT3m0YC4NlOZBqnk6NwP3357JZBlLVtfvSggaJde3bkislJxnIjagEGl5TZCgh2ZB9wFBHtBf7UxkaU90P3g7LMOpkv90ByZC4ODy83ebh4x7egB6vqsHZCecKWGwgAuKLHDOflDLKwlWMNZBv5bQgpCGvv7JlPkUCa4PJlRIRYvfeL5SAZDZD";
+      const META_TOKEN = "EAAxFqZC511AYBTVKZBfCZAGvZAxosjVVT98Te0zRfwhtddtuI3HZCZAqY28T379BancXYeeKDebWx8HaD2HssnO3RPZAoHsLsLAAZAZC8wztSGUbu04Ig8i2uZBiihjStAC7keqLkeWRzNR8L26MKHWUt3JtF4Ruxpc5aJDnZBnxW65ZBuZAUxYDDVOWZBKcEkCkZBEZAy3r";
 
       // 1. Llamar a Meta para obtener la landing page
       const metaUrl = `https://graph.facebook.com/${API_VERSION}/${ad_id}?fields=adcreatives{object_story_spec{link_data{link}}}&access_token=${META_TOKEN}`;
